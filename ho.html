@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Futuristic Gaming Website</title>
+  <style>
+    /* General Styles */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 {
+      text-align: center;
+      text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: rgba(20, 20, 20, 0.9);
+      padding: 15px 30px;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+    }
+
+    .navbar .logo {
+      position: absolute;
+      left: 20px;
+      border-radius: 50%;
+      overflow: hidden;
+    }
+
+    .navbar .logo img {
+      height: 50px;
+      width: 50px;
+      border-radius: 50%;
+      border: 2px solid #0ff;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 40px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 18px;
+      position: relative;
+      transition: color 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color: #0ff;
+    }
+
+    .navbar ul li a::after {
+      content: "";
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      left: 0;
+      bottom: -5px;
+      background: #0ff;
+      transition: 0.3s;
+    }
+
+    .navbar ul li a:hover::after {
+      width: 100%;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      animation: fadeIn 3s ease-in-out forwards;
+      opacity: 0;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+
+    /* Game Cards */
+    .games {
+      padding: 80px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .game-card {
+      background: rgba(30, 30, 30, 0.9);
+      border: 2px solid #0ff;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .game-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .game-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px #0ff;
+    }
+
+    /* Tournaments */
+    .tournaments {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .countdown {
+      font-size: 2rem;
+      margin-top: 20px;
+      text-shadow: 0 0 10px #0f0;
+    }
+
+    /* Community */
+    .community {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .chat-box {
+      width: 80%;
+      margin: auto;
+      height: 250px;
+      background: rgba(20, 20, 20, 0.9);
+      border: 2px solid #0f0;
+      border-radius: 15px;
+      overflow-y: auto;
+      padding: 15px;
+      text-align: left;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+      border-top: 2px solid #0ff;
+    }
+
+    footer .socials {
+      margin-bottom: 10px;
+    }
+
+    footer .socials a {
+      margin: 0 10px;
+      color: #0ff;
+      text-decoration: none;
+      font-size: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"><img src="ggg.jpeg" alt="Logo"></div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Games</a></li>
+      <li><a href="#">Tournaments</a></li>
+      <li><a href="#">Community</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <video autoplay muted loop>
+      <source src="your-video.mp4" type="video/mp4">
+    </video>
+    <h1>Welcome to Neon Gaming</h1>
+  </section>
+
+  <!-- Featured Games -->
+  <section class="games">
+    <div class="game-card"><img src="game1.jpg" alt="Game"><h3>Game 1</h3></div>
+    <div class="game-card"><img src="game2.jpg" alt="Game"><h3>Game 2</h3></div>
+    <div class="game-card"><img src="game3.jpg" alt="Game"><h3>Game 3</h3></div>
+    <div class="game-card"><img src="game4.jpg" alt="Game"><h3>Game 4</h3></div>
+    <div class="game-card"><img src="game5.jpg" alt="Game"><h3>Game 5</h3></div>
+    <div class="game-card"><img src="game6.jpg" alt="Game"><h3>Game 6</h3></div>
+    <div class="game-card"><img src="game7.jpg" alt="Game"><h3>Game 7</h3></div>
+    <div class="game-card"><img src="game8.jpg" alt="Game"><h3>Game 8</h3></div>
+  </section>
+
+  <!-- Tournaments -->
+  <section class="tournaments">
+    <h2>Upcoming Tournament</h2>
+    <div class="countdown" id="countdown"></div>
+  </section>
+
+  <!-- Community -->
+  <section class="community">
+    <h2>Community Chat</h2>
+    <div class="chat-box">
+      <p><strong>User1:</strong> Who’s ready for the next tournament? 🔥</p>
+      <p><strong>User2:</strong> Count me in! 😎</p>
+      <p><strong>User3:</strong> Let’s gooo! 🚀</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="socials">
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">Discord</a>
+    </div>
+    <p>&copy; 2025 Neon Gaming. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Countdown Timer
+    const countdown = document.getElementById("countdown");
+    const targetDate = new Date("2025-09-30T00:00:00").getTime();
+
+    setInterval(() => {
+      const now = new Date().getTime();
+      const distance = targetDate - now;
+
+      if (distance < 0) {
+        countdown.innerHTML = "Tournament Started!";
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      countdown.innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+    }, 1000);
+  </script>
+
+</body>
+</html>
